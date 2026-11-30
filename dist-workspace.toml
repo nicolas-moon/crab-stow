@@ -13,3 +13,12 @@ installers = []
 targets = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-apple-darwin", "x86_64-unknown-linux-gnu", "x86_64-pc-windows-msvc"]
 # Where to host releases
 hosting = "github"
+# Sign macOS binaries with a Developer ID certificate.
+# Requires CODESIGN_IDENTITY, CODESIGN_CERTIFICATE, and
+# CODESIGN_CERTIFICATE_PASSWORD repository secrets.
+macos-sign = true
+
+# The legacy macos-14 (Sonoma) runner's `security import` rejects modern
+# OpenSSL-generated PKCS#12 files ("MAC verification failed") even with the
+# correct password; macos-15 (Sequoia) imports them fine.
+github-custom-runners = { "aarch64-apple-darwin" = "macos-15" }
