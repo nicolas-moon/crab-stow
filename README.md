@@ -10,6 +10,12 @@ A Rust reimplementation of GNU stow for managing symlink farms.
 
 ## Installation
 
+### From a release
+
+Prebuilt binaries for Linux (x86_64/aarch64), macOS (x86_64/Apple Silicon), and Windows (x86_64)
+are built automatically by [cargo dist](https://axodotdev.github.io/cargo-dist/) and attached to
+[GitHub Releases](https://github.com/nicolas-moon/crab-stow/releases).
+
 ### From source
 
 ```bash
