@@ -1,6 +1,6 @@
 [package]
 name = "crab-stow"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2021"
 authors = ["Nicolas Moon <nmoon@nickmoon.rocks"]
 description = "A Rust implementation of GNU stow"
