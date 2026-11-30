@@ -20,6 +20,10 @@ install:
 uninstall:
     cargo uninstall crab-stow
 
+# Preview what cargo dist would build/release (requires cargo-dist)
+dist:
+    cargo dist plan
+
 # Run the tests
 test:
     cargo test
